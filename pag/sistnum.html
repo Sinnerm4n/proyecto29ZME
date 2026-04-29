@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>SISTEMASNUMERICOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="padre">
+        <header>
+            <table>
+                <tr>
+                    <td><div class="logo"><img src="../img/logo3.png" alt="" width="60px"></div></td>
+                    <td><div class="titulo">SISTEMAS NUMERICOS</div></td>
+                </tr>
+            </table>
+        </header> <!--encabezado titulos,banner logo-->
+        <nav><!--menus-->
+            <table>
+                <tr>
+                    <td> <div class="caja"><a href="../index.html">home</a> </div> </td>
+                    <td> <div class="caja"><a href="../pag/definiciones.html">definiciones</a> </div> </td>
+                    <td> <div class="caja"><a href="../pag/personajes.html">personajes</a> </div> </td>
+                    <td> <div class="caja"><a href="../pag/generaciones.html">generaciones</a> </div> </td>
+                    <td><div class="caja"><a href="../pag/sisope.html">sistemas operativos</a> </div>  </td>
+                    <td><div class="caja"><a href="../pag/algoritmos.html">algoritmos</a> </div> </td>
+                    <td><div class="caja"><a href="sistnum.html">sistemas de numeracion</a> </div> </td>
+                </tr>
+            </table>
+        </nav> 
+        <section>
+            <h2>Codigos Numericos</h2>
+            <p>Estamos acostumbrados a trabajar con el sistema decimal, en base 10, en el que se emplean diez cifras (0, 1, 2, 3, 4, 5, 6, 7, 8, 9). 
+               <br>El sistema decimal es, además, un sistema posicional, ya que cada dígito obtiene el valor dependiendo de la posición que ocupa en la cifra. Así, el 4 tiene valores distintos en los números 43, 419 o simplemente 4.
+               <br>En el primer caso (43), el 4, como ocupa la segunda posición, tiene un valor de 40 (4x101 = 4 x 10); en el segundo (419), al ocupar la tercera posición de la serie, equivale a 400 (4x102 = 4 x 100). En el tercer caso, el 4 ocupa la primera posición (4x100 = 4 x 1) y, obviamente, equivale a 4. Como puede apreciarse, las posiciones que ocupa el 4 en la cifra modifican su valor en base 10, de acuerdo con la siguiente tabla:
+               <ul>
+                <li>Posición 1: 100 = 1 </li>
+                <li>Posición 2: 101 = 10 </li>
+                <li>Posición 3: 102 = 100</li>
+                <li>Posición 4: 103 = 1000 </li>
+                <li>Y así sucesivamente. </li>
+               </ul> 
+               <br>Además del código decimal, también utilizamos, sin darnos cuenta, otros sistemas de numeración. Por ejemplo, cuando miramos el reloj para saber la hora, estamos obteniendo la información mediante un sistema numérico sexagesimal (de base 60), heredado de los antiguos babilonios (quienes, a su vez, lo adoptaron de los sumerios). Este «extraño» sistema de numeración también es utilizado en la actualidad para expresar las medidas de los ángulos.
+
+            </p>
+            <h2>El Codigo Binario</h2>
+            <p>El sistema de numeración binario (o en base 2), con el que trabajan los ordenadores, en lugar de contar con las cifras del 0 al 9, sólo contempla dos cifras: el 0 y el 1. Y sólo con ellas se deben representar todos los valores. Veamos la siguiente tabla:
+            
+            </p>
+            <center>
+                <table border="2px">
+                    <tr class="tabla1">
+                        <th>SISTEMA DECIMAL</th>
+                        <th>SISTEMA BINARIO <br> 4BITS </th>
+                    </tr>
+                    <tr class="sub1">
+                        <td>0</td>
+                        <td>0000</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>1</td>
+                        <td>0001</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>2</td>
+                        <td>0010</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>3</td>
+                        <td>0011</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>4</td>
+                        <td>0100</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>5</td>
+                        <td>0101</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>6</td>
+                        <td>0110</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>7</td>
+                        <td>0111</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>8</td>
+                        <td>1000</td>
+                    </tr>
+                    <tr class="sub1">
+                        <td>9</td>
+                        <td>1001</td>
+                    </tr>
+                                 
+                </table>
+            </center>
+            <p>Como puede verse, los números del sistema decimal son representados por cifras que sólo contienen los dígitos 0 y 1.
+                <br>Con un solo bit sólo podemos indicar el valor de 0 o de 1. Pero con dos bits de información podemos hacer hasta cuatro combinaciones (00, 01, 10, 11). Con tres bits se pueden representar hasta ocho valores (000, 001, 010, 011, 100, 101, 110, 111).
+                <br>Para determinar cuántos valores se pueden representar con cierto número de bits hay que realizar un sencillo cálculo que consiste en utilizar el número de bits como exponencial de 2.
+            </p>
+        </section> <!--contenido-->
+        <footer> <!--pie de pagina-->
+            <h5>Diseñado por: Z. Mauricio escobar UMSA 2026</h5>
+        </footer> 
+    </div>
+</body>
+</html>
